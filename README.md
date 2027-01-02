@@ -90,3 +90,43 @@ Le projet est développé en équipe à l'aide de Git et GitHub.
 ## Statut du projet
 
 **En cours de développement.**
+
+# Compilation et exécution de l'analyseur lexical
+
+## 1. Générer le fichier C avec Flex
+
+Depuis la racine du projet :
+
+```bash
+flex src/lexical/lexer.l
+```
+
+Cette commande génère le fichier `lex.yy.c`.
+
+## 2. Compiler le fichier C
+
+```bash
+gcc lex.yy.c -o lexer
+```
+
+Cette commande produit l'exécutable `lexer`.
+
+## 3. Exécuter l'analyseur lexical
+
+```bash
+./lexer
+```
+
+L'analyseur attend maintenant une entrée au clavier.
+
+## 4. Terminer la saisie
+
+Appuyer sur `Ctrl + D` pour signaler la fin de l'entrée.
+
+## 5. Résumé des fichiers générés
+
+| Fichier | Rôle |
+|---|---|
+| `lexer.l` | Code source Flex |
+| `lex.yy.c` | Code C généré par Flex |
+| `lexer` | Programme exécutable |

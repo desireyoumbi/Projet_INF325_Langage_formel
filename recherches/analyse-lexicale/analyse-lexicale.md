@@ -31,7 +31,7 @@ Il est constitué des catégories suivantes :
 
 Les lettres servent à former les identifiants et les mots-clés.
 
-Les lettres accentuées ne sont pas autorisées dans les identifiants.
+Les lettres accentuées ne sont pas autorisées dans les identifiants. Elles sont toutefois autorisées dans les mots-clés qui en comportent explicitement, comme `Début`, `Répéter` et `Réel`.
 
 ### 2.2 Chiffres
 
@@ -41,14 +41,14 @@ Ils permettent de former les nombres entiers et réels.
 
 ### 2.3 Caractères spéciaux
 
-| Catégorie                 | Caractères         |
-| ------------------------- | ------------------ |
-| Soulignement              | `_`                |
-| Point décimal             | `.`                |
-| Opérateurs arithmétiques  | `+`, `-`, `*`, `/` |
-| Opérateurs de comparaison | `<`, `>`, `=`      |
-| Délimiteurs               | `(`, `)`, `[`, `]` |
-| Séparateurs               | `,`, `;`, `:`      |
+| Catégorie | Caractères |
+|---|---|
+| Soulignement | `_` |
+| Point décimal | `.` |
+| Opérateurs arithmétiques | `+`, `-`, `*`, `/` |
+| Opérateurs de comparaison | `<`, `>`, `=` |
+| Délimiteurs | `(`, `)`, `[`, `]` |
+| Séparateurs | `,`, `;`, `:` |
 
 Certains opérateurs sont constitués de plusieurs caractères, notamment `<-`, `<=`, `>=` et `<>`.
 
@@ -79,6 +79,13 @@ Avec :
 
 **Remarque :** les commentaires ne font pas partie du langage. Les constructions `//` et `/* ... */` ne sont donc pas prévues.
 
+### 2.6 Sensibilité à la casse
+
+Le langage est insensible à la casse pour les mots-clés. Ceux-ci peuvent donc être écrits en majuscules, en minuscules ou avec une combinaison des deux.
+
+Par exemple, `Algorithme`, `ALGORITHME` et `algorithme` représentent le même mot-clé.
+
+Cette règle s'applique à l'ensemble des mots-clés du langage.
 
 ## 3. Lexèmes et tokens
 
@@ -140,8 +147,8 @@ Les mots-clés sont des mots réservés qui possèdent une signification particu
 | `Répéter` | REPETER |
 | `Lire` | LIRE |
 | `Ecrire` | ECRIRE |
-| `Entier` | ENTIER |
-| `Réel` | REEL |
+| `Entier` | ENTIER_TYPE |
+| `Réel` | REEL_TYPE |
 | `Tableau` | TABLEAU |
 | `DIV` | DIV |
 | `MOD` | MOD |
@@ -202,12 +209,11 @@ Les espaces et les tabulations sont ignorés par l'analyseur lexical.
 
 Les retours à la ligne doivent être conservés ou signalés à l'analyseur syntaxique, car ils peuvent séparer deux instructions lorsque le point-virgule est absent.
 
-
 ## 5. Expressions régulières
 
 Une expression régulière est une notation permettant de décrire la forme qu'un lexème doit respecter pour être reconnu par l'analyseur lexical.
 
-### 5.1. Principaux symboles
+### 5.1 Principaux symboles
 
 | Symbole | Signification | Exemple |
 |---|---|---|
@@ -220,7 +226,7 @@ Une expression régulière est une notation permettant de décrire la forme qu'u
 | `.` | N'importe quel caractère sauf le retour à la ligne | `a.b` |
 | `\.` | Le caractère point lui-même | `\.` |
 
-### 5.2. Expressions régulières de notre langage
+### 5.2 Expressions régulières de notre langage
 
 | Catégorie | Expression régulière | Exemples de lexèmes |
 |---|---|---|
@@ -228,7 +234,7 @@ Une expression régulière est une notation permettant de décrire la forme qu'u
 | Entier | `[0-9]+` | `10`, `250`, `0` |
 | Réel | `[0-9]+\.[0-9]+` | `12.5`, `3.14` |
 
-### 5.3. Rôle dans notre projet
+### 5.3 Rôle dans notre projet
 
 Les expressions régulières permettent de décrire les formes des lexèmes que Flex devra reconnaître afin de produire les tokens destinés à Bison.
 
@@ -265,7 +271,7 @@ Les mots-clés sont des mots réservés du langage. Ils permettent d'identifier 
 
 Les opérateurs et les délimiteurs sont des symboles utilisés dans le langage pour effectuer des opérations, comparer des valeurs et structurer les instructions.
 
-### 7.1. Opérateurs
+### 7.1 Opérateurs
 
 | Lexème | Token associé | Rôle |
 |---|---|---|
@@ -281,7 +287,7 @@ Les opérateurs et les délimiteurs sont des symboles utilisés dans le langage 
 | `=` | EGAL | Égalité |
 | `<>` | DIFFERENT | Différence |
 
-### 7.2. Délimiteurs et séparateurs
+### 7.2 Délimiteurs et séparateurs
 
 | Lexème | Token associé | Rôle |
 |---|---|---|
@@ -294,7 +300,7 @@ Les opérateurs et les délimiteurs sont des symboles utilisés dans le langage 
 | `:` | DEUX_POINTS | Séparation du nom et du type |
 | `..` | INTERVALLE | Définition des bornes d'un tableau |
 
-### 7.3. Importance pour l'analyse lexicale
+### 7.3 Importance pour l'analyse lexicale
 
 Flex doit reconnaître chaque symbole et lui associer le token correspondant.
 

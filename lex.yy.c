@@ -354,8 +354,8 @@ static void yynoreturn yy_fatal_error ( const char* msg  );
 	(yy_hold_char) = *yy_cp; \
 	*yy_cp = '\0'; \
 	(yy_c_buf_p) = yy_cp;
-#define YY_NUM_RULES 6
-#define YY_END_OF_BUFFER 7
+#define YY_NUM_RULES 30
+#define YY_END_OF_BUFFER 31
 /* This struct is not used in this scanner,
    but its presence is necessary. */
 struct yy_trans_info
@@ -363,28 +363,31 @@ struct yy_trans_info
 	flex_int32_t yy_verify;
 	flex_int32_t yy_nxt;
 	};
-static const flex_int16_t yy_accept[15] =
+static const flex_int16_t yy_accept[45] =
     {   0,
-        0,    0,    7,    5,    4,    4,    3,    1,    4,    0,
-        3,    1,    2,    0
+        0,    0,   31,   29,   26,   27,   28,   26,   16,   17,
+       12,   10,   20,   11,   29,   13,   24,   22,   21,    7,
+        9,    8,   25,   18,   19,   26,   28,   26,   23,    0,
+       24,    1,    3,    4,    6,    5,   25,   15,    2,    1,
+        0,    2,   14,    0
     } ;
 
 static const YY_CHAR yy_ec[256] =
     {   0,
         1,    1,    1,    1,    1,    1,    1,    1,    2,    3,
-        1,    1,    2,    1,    1,    1,    1,    1,    1,    1,
+        1,    1,    4,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    2,    1,    1,    1,    1,    1,    1,    1,    1,
-        1,    1,    1,    1,    1,    4,    1,    5,    5,    5,
-        5,    5,    5,    5,    5,    5,    5,    1,    1,    1,
-        1,    1,    1,    1,    6,    6,    6,    6,    6,    6,
-        6,    6,    6,    6,    6,    6,    6,    6,    6,    6,
-        6,    6,    6,    6,    6,    6,    6,    6,    6,    6,
-        1,    1,    1,    1,    6,    1,    6,    6,    6,    6,
+        1,    5,    1,    1,    1,    1,    1,    1,    1,    6,
+        7,    8,    9,   10,   11,   12,   13,   14,   14,   14,
+       14,   14,   14,   14,   14,   14,   14,   15,   16,   17,
+       18,   19,    1,    1,   20,   20,   20,   20,   20,   20,
+       20,   20,   20,   20,   20,   20,   20,   20,   20,   20,
+       20,   20,   20,   20,   20,   20,   20,   20,   20,   20,
+       21,    1,   22,    1,   20,    1,   20,   20,   20,   20,
 
-        6,    6,    6,    6,    6,    6,    6,    6,    6,    6,
-        6,    6,    6,    6,    6,    6,    6,    6,    6,    6,
-        6,    6,    1,    1,    1,    1,    1,    1,    1,    1,
+       20,   20,   20,   20,   20,   20,   20,   20,   20,   20,
+       20,   20,   20,   20,   20,   20,   20,   20,   20,   20,
+       20,   20,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
         1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
@@ -401,33 +404,55 @@ static const YY_CHAR yy_ec[256] =
         1,    1,    1,    1,    1
     } ;
 
-static const YY_CHAR yy_meta[7] =
+static const YY_CHAR yy_meta[23] =
     {   0,
-        1,    2,    2,    1,    3,    1
+        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
+        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
+        1,    1
     } ;
 
-static const flex_int16_t yy_base[17] =
+static const flex_int16_t yy_base[45] =
     {   0,
-        0,    0,   13,   14,    0,    0,    3,    4,    0,    0,
-        0,    0,    0,   14,   10,    8
+        0,    0,   64,   67,   21,   67,   20,   25,   67,   67,
+       67,   67,   67,   67,   51,   67,   19,   67,   67,   17,
+       67,   44,   18,   67,   67,   32,   36,   40,   67,   29,
+       34,   33,   67,   67,   67,   67,   36,   43,   38,   45,
+       47,   46,   37,   67
     } ;
 
-static const flex_int16_t yy_def[17] =
+static const flex_int16_t yy_def[45] =
     {   0,
-       14,    1,   14,   14,   15,   15,   14,   14,   15,   16,
-        7,    8,   16,    0,   14,   14
+       44,    1,   44,   44,   44,   44,   44,   44,   44,   44,
+       44,   44,   44,   44,   44,   44,   44,   44,   44,   44,
+       44,   44,   44,   44,   44,   44,   44,   44,   44,   44,
+       44,   44,   44,   44,   44,   44,   44,   44,   44,   44,
+       44,   44,   44,    0
     } ;
 
-static const flex_int16_t yy_nxt[21] =
+static const flex_int16_t yy_nxt[90] =
     {   0,
-        4,    5,    6,    4,    7,    8,   10,   11,   12,   12,
-       13,    9,   14,    3,   14,   14,   14,   14,   14,   14
+        4,    5,    6,    7,    8,    9,   10,   11,   12,   13,
+       14,   15,   16,   17,   18,   19,   20,   21,   22,   23,
+       24,   25,   26,   27,   27,   26,   26,   33,   27,   28,
+       30,   37,   31,   26,   34,   35,   26,   37,   32,   27,
+       27,   26,   38,   27,   28,   30,   40,   31,   39,   37,
+       43,   42,   40,   32,   41,   37,   38,   42,   40,   42,
+       43,   36,   29,   44,   40,   42,    3,   44,   44,   44,
+       44,   44,   44,   44,   44,   44,   44,   44,   44,   44,
+       44,   44,   44,   44,   44,   44,   44,   44,   44
     } ;
 
-static const flex_int16_t yy_chk[21] =
+static const flex_int16_t yy_chk[90] =
     {   0,
-        1,    1,    1,    1,    1,    1,    7,    7,    8,    8,
-       16,   15,    3,   14,   14,   14,   14,   14,   14,   14
+        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
+        1,    1,    1,    1,    1,    1,    1,    1,    1,    1,
+        1,    1,    5,    7,    7,    5,    8,   20,    8,    8,
+       17,   23,   17,   26,   20,   20,   26,   23,   17,   27,
+       27,   28,   30,   28,   28,   31,   32,   31,   30,   37,
+       43,   39,   32,   31,   38,   37,   38,   39,   40,   42,
+       41,   22,   15,    3,   40,   42,   44,   44,   44,   44,
+       44,   44,   44,   44,   44,   44,   44,   44,   44,   44,
+       44,   44,   44,   44,   44,   44,   44,   44,   44
     } ;
 
 static yy_state_type yy_last_accepting_state;
@@ -445,11 +470,52 @@ int yy_flex_debug = 0;
 #define YY_RESTORE_YY_MORE_OFFSET
 char *yytext;
 #line 1 "src/lexical/lexer.l"
-#line 2 "src/lexical/lexer.l"
+#line 3 "src/lexical/lexer.l"
 #include <stdio.h>
 #include <stdlib.h>
-#line 452 "lex.yy.c"
-#line 453 "lex.yy.c"
+#include <string.h>
+#include <ctype.h>
+int numero_ligne = 1;
+
+char* comparer_mot_cle(const char *mot)
+{
+    char copie[100];
+    int i;
+
+    for (i = 0; mot[i] != '\0' && i < 99; i++)
+        copie[i] = toupper((unsigned char)mot[i]);
+
+    copie[i] = '\0';
+
+    if (strcmp(copie, "ALGORITHME") == 0) return "ALGORITHME";
+    if (strcmp(copie, "VARIABLES") == 0) return "VARIABLES";
+    if (strcmp(copie, "DEBUT") == 0) return "DEBUT";
+    if (strcmp(copie, "FIN") == 0) return "FIN";
+    if (strcmp(copie, "POUR") == 0) return "POUR";
+    if (strcmp(copie, "JUSQUA") == 0) return "JUSQUA";
+    if (strcmp(copie, "PAS") == 0) return "PAS";
+    if (strcmp(copie, "FAIRE") == 0) return "FAIRE";
+    if (strcmp(copie, "FINPOUR") == 0) return "FINPOUR";
+    if (strcmp(copie, "TANTQUE") == 0) return "TANTQUE";
+    if (strcmp(copie, "FINTANTQUE") == 0) return "FINTANTQUE";
+    if (strcmp(copie, "REPETER") == 0) return "REPETER";
+    if (strcmp(copie, "LIRE") == 0) return "LIRE";
+    if (strcmp(copie, "ECRIRE") == 0) return "ECRIRE";
+    if (strcmp(copie, "ENTIER") == 0) return "ENTIER_TYPE";
+    if (strcmp(copie, "REEL") == 0) return "REEL_TYPE";
+    if (strcmp(copie, "TABLEAU") == 0) return "TABLEAU";
+    if (strcmp(copie, "DIV") == 0) return "DIV";
+    if (strcmp(copie, "MOD") == 0) return "MOD";
+    if (strcmp(copie, "ET") == 0) return "ET";
+    if (strcmp(copie, "OU") == 0) return "OU";
+    if (strcmp(copie, "DE") == 0) return "DE";
+    if (strcmp(copie, "A") == 0) return "A";
+    if (strcmp(copie, "NON") == 0) return "NON";
+
+    return NULL;
+}
+#line 518 "lex.yy.c"
+#line 519 "lex.yy.c"
 
 #define INITIAL 0
 
@@ -666,10 +732,10 @@ YY_DECL
 		}
 
 	{
-#line 15 "src/lexical/lexer.l"
+#line 57 "src/lexical/lexer.l"
 
 
-#line 673 "lex.yy.c"
+#line 739 "lex.yy.c"
 
 	while ( /*CONSTCOND*/1 )		/* loops until end-of-file is reached */
 		{
@@ -696,13 +762,13 @@ yy_match:
 			while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 				{
 				yy_current_state = (int) yy_def[yy_current_state];
-				if ( yy_current_state >= 15 )
+				if ( yy_current_state >= 45 )
 					yy_c = yy_meta[yy_c];
 				}
 			yy_current_state = yy_nxt[yy_base[yy_current_state] + yy_c];
 			++yy_cp;
 			}
-		while ( yy_base[yy_current_state] != 14 );
+		while ( yy_base[yy_current_state] != 67 );
 
 yy_find_action:
 		yy_act = yy_accept[yy_current_state];
@@ -728,36 +794,180 @@ do_action:	/* This label is used only to access EOF actions. */
 
 case 1:
 YY_RULE_SETUP
-#line 17 "src/lexical/lexer.l"
-{ printf("IDENTIFIANT : %s\n", yytext); }
+#line 59 "src/lexical/lexer.l"
+{
+    printf("ERREUR LEXICALE : identifiant invalide %s\n", yytext);
+}
 	YY_BREAK
 case 2:
 YY_RULE_SETUP
-#line 18 "src/lexical/lexer.l"
-{ printf("REEL : %s\n", yytext); }
+#line 63 "src/lexical/lexer.l"
+{
+    printf("ERREUR LEXICALE : nombre reel invalide %s\n", yytext);
+}
 	YY_BREAK
 case 3:
 YY_RULE_SETUP
-#line 19 "src/lexical/lexer.l"
-{ printf("ENTIER : %s\n", yytext); }
+#line 67 "src/lexical/lexer.l"
+{ printf("AFFECTATION : %s\n", yytext); }
 	YY_BREAK
 case 4:
-/* rule 4 can match eol */
 YY_RULE_SETUP
-#line 21 "src/lexical/lexer.l"
-{ /* Ignorer les espaces */ }
+#line 68 "src/lexical/lexer.l"
+{ printf("INFERIEUR_EGAL : %s\n", yytext); }
 	YY_BREAK
 case 5:
 YY_RULE_SETUP
-#line 23 "src/lexical/lexer.l"
-{ printf("CARACTERE INCONNU : %s\n", yytext); }
+#line 69 "src/lexical/lexer.l"
+{ printf("SUPERIEUR_EGAL : %s\n", yytext); }
 	YY_BREAK
 case 6:
 YY_RULE_SETUP
-#line 25 "src/lexical/lexer.l"
+#line 70 "src/lexical/lexer.l"
+{ printf("DIFFERENT : %s\n", yytext); }
+	YY_BREAK
+case 7:
+YY_RULE_SETUP
+#line 71 "src/lexical/lexer.l"
+{ printf("INFERIEUR : %s\n", yytext); }
+	YY_BREAK
+case 8:
+YY_RULE_SETUP
+#line 72 "src/lexical/lexer.l"
+{ printf("SUPERIEUR : %s\n", yytext); }
+	YY_BREAK
+case 9:
+YY_RULE_SETUP
+#line 73 "src/lexical/lexer.l"
+{ printf("EGAL : %s\n", yytext); }
+	YY_BREAK
+case 10:
+YY_RULE_SETUP
+#line 75 "src/lexical/lexer.l"
+{ printf("PLUS : %s\n", yytext); }
+	YY_BREAK
+case 11:
+YY_RULE_SETUP
+#line 76 "src/lexical/lexer.l"
+{ printf("MOINS : %s\n", yytext); }
+	YY_BREAK
+case 12:
+YY_RULE_SETUP
+#line 77 "src/lexical/lexer.l"
+{ printf("MULTIPLICATION : %s\n", yytext); }
+	YY_BREAK
+case 13:
+YY_RULE_SETUP
+#line 78 "src/lexical/lexer.l"
+{ printf("DIVISION : %s\n", yytext); }
+	YY_BREAK
+case 14:
+YY_RULE_SETUP
+#line 80 "src/lexical/lexer.l"
+{
+    printf("ERREUR LEXICALE : nombre reel invalide %s\n", yytext);
+}
+	YY_BREAK
+case 15:
+YY_RULE_SETUP
+#line 84 "src/lexical/lexer.l"
+{
+    printf("REEL : %s\n", yytext);
+}
+	YY_BREAK
+case 16:
+YY_RULE_SETUP
+#line 89 "src/lexical/lexer.l"
+{ printf("PARENTHESE_OUVRANTE : %s\n", yytext); }
+	YY_BREAK
+case 17:
+YY_RULE_SETUP
+#line 90 "src/lexical/lexer.l"
+{ printf("PARENTHESE_FERMANTE : %s\n", yytext); }
+	YY_BREAK
+case 18:
+YY_RULE_SETUP
+#line 92 "src/lexical/lexer.l"
+{ printf("CROCHET_OUVRANT : %s\n", yytext); }
+	YY_BREAK
+case 19:
+YY_RULE_SETUP
+#line 93 "src/lexical/lexer.l"
+{ printf("CROCHET_FERMANT : %s\n", yytext); }
+	YY_BREAK
+case 20:
+YY_RULE_SETUP
+#line 95 "src/lexical/lexer.l"
+{ printf("VIRGULE : %s\n", yytext); }
+	YY_BREAK
+case 21:
+YY_RULE_SETUP
+#line 96 "src/lexical/lexer.l"
+{ printf("POINT_VIRGULE : %s\n", yytext); }
+	YY_BREAK
+case 22:
+YY_RULE_SETUP
+#line 97 "src/lexical/lexer.l"
+{ printf("DEUX_POINTS : %s\n", yytext); }
+	YY_BREAK
+case 23:
+YY_RULE_SETUP
+#line 98 "src/lexical/lexer.l"
+{ printf("INTERVALLE : %s\n", yytext); }
+	YY_BREAK
+case 24:
+YY_RULE_SETUP
+#line 101 "src/lexical/lexer.l"
+{
+    printf("ENTIER : %s\n", yytext);
+}
+	YY_BREAK
+case 25:
+YY_RULE_SETUP
+#line 105 "src/lexical/lexer.l"
+{
+    char *token = comparer_mot_cle(yytext);
+
+    if (token != NULL)
+        printf("Ligne %d : MOT-CLE(%s)\n", numero_ligne, token);
+    else
+        printf("IDENTIFIANT : %s\n", yytext);
+}
+	YY_BREAK
+case 26:
+YY_RULE_SETUP
+#line 115 "src/lexical/lexer.l"
+{ /* Ignorer les espaces et tabulations */ }
+	YY_BREAK
+case 27:
+/* rule 27 can match eol */
+YY_RULE_SETUP
+#line 117 "src/lexical/lexer.l"
+{
+    printf("NOUVELLE_LIGNE\n");
+    numero_ligne++;
+}
+	YY_BREAK
+case 28:
+YY_RULE_SETUP
+#line 122 "src/lexical/lexer.l"
+{
+    /* Ignorer les espaces */
+}
+	YY_BREAK
+case 29:
+YY_RULE_SETUP
+#line 126 "src/lexical/lexer.l"
+{
+    printf("CARACTERE INCONNU : %s\n", yytext);
+}
+	YY_BREAK
+case 30:
+YY_RULE_SETUP
+#line 130 "src/lexical/lexer.l"
 ECHO;
 	YY_BREAK
-#line 761 "lex.yy.c"
+#line 971 "lex.yy.c"
 case YY_STATE_EOF(INITIAL):
 	yyterminate();
 
@@ -1054,7 +1264,7 @@ static int yy_get_next_buffer (void)
 		while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 			{
 			yy_current_state = (int) yy_def[yy_current_state];
-			if ( yy_current_state >= 15 )
+			if ( yy_current_state >= 45 )
 				yy_c = yy_meta[yy_c];
 			}
 		yy_current_state = yy_nxt[yy_base[yy_current_state] + yy_c];
@@ -1082,11 +1292,11 @@ static int yy_get_next_buffer (void)
 	while ( yy_chk[yy_base[yy_current_state] + yy_c] != yy_current_state )
 		{
 		yy_current_state = (int) yy_def[yy_current_state];
-		if ( yy_current_state >= 15 )
+		if ( yy_current_state >= 45 )
 			yy_c = yy_meta[yy_c];
 		}
 	yy_current_state = yy_nxt[yy_base[yy_current_state] + yy_c];
-	yy_is_jam = (yy_current_state == 14);
+	yy_is_jam = (yy_current_state == 44);
 
 		return yy_is_jam ? 0 : yy_current_state;
 }
@@ -1762,7 +1972,7 @@ void yyfree (void * ptr )
 
 #define YYTABLES_NAME "yytables"
 
-#line 25 "src/lexical/lexer.l"
+#line 130 "src/lexical/lexer.l"
 
 
 int main(void)
@@ -1770,3 +1980,4 @@ int main(void)
     yylex();
     return 0;
 }
+
